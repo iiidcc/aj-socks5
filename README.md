@@ -36,8 +36,6 @@
 - 默认保留机器的 IPv6、拥塞控制和时区。需要沿用旧版的系统调优时，可显式添加 `--tune-system`。UFW 不会被重置，卸载时仅清理带有本工具标记的规则。
 - 卸载清理 AJ 管理的节点、日志和快捷命令；其他程序使用的系统软件包，以及旧版未标记归属的防火墙规则会保留。
 
-## 发布到自己的 GitHub 仓库
+## 其他
 
-如需发布自己的版本，将 `AJ.sh`、`README.md` 和 `.gitattributes` 放在仓库根目录。把上方安装命令中的 `iiidcc/aj-socks5` 和 `main` 换成自己仓库的所有者、名称和分支。
-
-本项目基于 [TikTok-AJ/socket5-out-xray](https://github.com/TikTok-AJ/socket5-out-xray) 修改。首次安装 Xray 核心时，脚本会下载并核对固定版本的 [XTLS 官方安装器](https://github.com/XTLS/Xray-install/blob/9d3ad49a3294d4c1d042f1fb6a16360b4d1befd1/install-release.sh)。
+首次安装 Xray 核心时，脚本会下载并核对固定版本的 [XTLS 官方安装器](https://github.com/XTLS/Xray-install/blob/9d3ad49a3294d4c1d042f1fb6a16360b4d1befd1/install-release.sh)。
